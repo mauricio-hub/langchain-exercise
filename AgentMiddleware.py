@@ -50,7 +50,7 @@ agent = create_agent(
     system_prompt="You are an inventory assistant.",
     middleware=[
         ModelCallLimitMiddleware(
-            run_limit=1,
+            run_limit=3,
             exit_behavior="end"
         )
     ]
